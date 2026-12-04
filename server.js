@@ -9,7 +9,8 @@ app.set("trust proxy", true); // correct client IP behind Vercel
 app.use(express.json());
 app.use(
   cors({
-    origin: process.env.CLIENT_URL ? process.env.CLIENT_URL.split(",").map((s) => s.trim()) : true,
+    origin: true,
+    credentials:true
   })
 );
 
